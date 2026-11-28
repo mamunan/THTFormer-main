@@ -1,5 +1,6 @@
 # THTFormer
-This is the official implementation of our paper [THTFormer: Topology-adaptive hypergraph transformer network for skeleton-based action recognition](https://www.sciencedirect.com/science/article/pii/S003132032500785X)
+This is the official implementation of our paper [THTFormer: Topology-adaptive hypergraph transformer network for skeleton-based action recognition (Pattern Recognition 2026)](https://www.sciencedirect.com/science/article/pii/S003132032500785X)
+
 # Preparation
 ### Install torchlight
 Run `pip install -e torchlight`
