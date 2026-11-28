@@ -37,7 +37,7 @@ Put downloaded data into the following directory structure:
   - NW-UCLA/
     - all_sqe
       ... # raw data of NW-UCLA
-  - ntu/
+  - ntu60/
   - ntu120/
   - nturgbd_raw/
     - nturgb+d_skeletons/     # from `nturgbd_skeletons_s001_to_s017.zip`
